@@ -10,13 +10,13 @@ Como ejemplo, si a mi me tocase hacer la mejora 1 seria: issue#01-BORJAGUZMAN
 
 Las mejoras están comentadas y detalladas en las siguientes páginas de la wiki correspondientes a cada clase:
  
-[Class Point](https://travis-ci.org/borja94/IWVG.SwC.borja94)
+[Issue#1.0: Class Point](https://travis-ci.org/borja94/IWVG.SwC.borja94)
 
-[Class User](https://travis-ci.org/borja94/IWVG.SwC.borja94)
+[Issue#2.0: Class User](https://travis-ci.org/borja94/IWVG.SwC.borja94)
 
-[Class Fraction](https://travis-ci.org/borja94/IWVG.SwC.borja94)
+[Issue#3.0: Class DecimalCollection](https://travis-ci.org/borja94/IWVG.SwC.borja94)
 
-[Class Decimal interval](https://travis-ci.org/borja94/IWVG.SwC.borja94)
+[Issue#4.0,4.1,4.2: Class Fraction](https://travis-ci.org/borja94/IWVG.SwC.borja94)
 
 Travis
 ------
