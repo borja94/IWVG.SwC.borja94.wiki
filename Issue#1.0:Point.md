@@ -1,2 +1,10 @@
-Issue#1.0:Point
+En la clase Point se debe añadir el cambio que se detalla a continuación:
 
+## Issue#01
+
+Se requiere posibilitar la modificación de las coordenadas que conforman un objeto de la clase punto mediante la creación de dos métodos que modifiquen el valor que cada atributo. Dichos métodos deben tener la siguiente firma:
+
+```java
+public void setX(int x);
+public void setX(int x);
+```
