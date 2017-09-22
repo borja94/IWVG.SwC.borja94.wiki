@@ -1,6 +1,6 @@
 En la clase User se debe añadir el cambio que se detalla a continuación:
 
-## Issue#02
+## Issue#2.0
 
 Se requiere la creación de un método que devuelva el valor del atributo name en mayúsculas.Para ello el método a realizar deberá tener la siguiente forma:
 
