@@ -1,6 +1,12 @@
 ## Bienvenido a la wiki del proyecto IWVG.SwC.borja94 
 ---
 ### Instrucciones
+Para realizar cada mejora, cada programador deberá crear una rama individuala partir de la rama develop y tras la finalización de la mejora, añadirla a la rama develop.
+
+La nomenclatura que deberán seguir todas las ramas es : issue#xx-NOMBRE_DEL_PROGRAMADOR.
+Como ejemplo, si a mi me tocase hacer la mejora 1 seria: issue#01-BORJAGUZMAN
+
 ---
 ### Travis
+[Tavis CI](https://travis-ci.org/borja94/IWVG.SwC.borja94)
 
