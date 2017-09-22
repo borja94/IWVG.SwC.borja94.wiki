@@ -18,7 +18,8 @@ Las mejoras están comentadas y detalladas en las siguientes páginas de la wiki
 
 [Class Decimal interval](https://travis-ci.org/borja94/IWVG.SwC.borja94)
 
----
 ### Travis
+------
+
 [Tavis CI](https://travis-ci.org/borja94/IWVG.SwC.borja94)
 
