@@ -1,6 +1,6 @@
 En la clase DecimalCollection se debe añadir el cambio que se detalla a continuación:
 
-## Issue#01
+## Issue#3.0
 
 Se requiere crear un método que devuelva el valor mínimo de la colección de números que contienen los objetos de esta clase. Dicho método tener la siguiente firma:
 
