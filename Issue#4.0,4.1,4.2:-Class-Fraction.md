@@ -1,0 +1,1 @@
+Issue#4.0,4.1,4.2: Class Fraction
