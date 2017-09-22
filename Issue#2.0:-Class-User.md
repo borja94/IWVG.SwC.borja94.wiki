@@ -1,0 +1,1 @@
+Issue#2.0: Class User
