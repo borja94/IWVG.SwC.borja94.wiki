@@ -7,26 +7,24 @@ Se requiere la creación de un método que indique mediante un booleano si una f
 ```java
 public bool isPropia();
 ```
-Por último antes de realizar el merge a la rama develop se deberán de crear y pasar los test correspondientes a dichos métodos en la clase FractionTest.
+Por último antes de realizar el merge a la rama develop se deberá de crear y pasar los test correspondiente a dicho método en la clase FractionTest.
 
 ---
 ## Issue#4.1
 
-Se requiere posibilitar la modificación de las coordenadas "x" e "y" que conforman un objeto de la clase punto mediante la creación de dos métodos que modifiquen el valor que cada atributo. Dichos métodos deben tener la siguiente firma:
+Se requiere la creación de un método para realizar la suma de dos fracciones. Dicho método debe tener la siguiente firma:
 
 ```java
-public void setX(int x);
-public void setX(int x);
+public Fraction sum(Fraction fraction);
 ```
-Por último antes de realizar el merge a la rama develop se deberán de crear y pasar los test correspondientes a dichos métodos en la clase FractionTest.
+Por último antes de realizar el merge a la rama develop se deberá de crear y pasar el test correspondiente a dicho métodos en la clase FractionTest.
 
 ---
 ## Issue#4.3
 
-Se requiere posibilitar la modificación de las coordenadas "x" e "y" que conforman un objeto de la clase punto mediante la creación de dos métodos que modifiquen el valor que cada atributo. Dichos métodos deben tener la siguiente firma:
+Se requiere la creación de un método que multiplique dos frácciones. Dicho método debe tener la siguiente firma:
 
 ```java
-public void setX(int x);
-public void setX(int x);
+public Fraction mult(Fraction fraction);
 ```
-Por último antes de realizar el merge a la rama develop se deberán de crear y pasar los test correspondientes a dichos métodos en la clase FractionTest.
+Por último antes de realizar el merge a la rama develop se deberá de crear y pasar el test correspondiente a dicho método en la clase FractionTest.
