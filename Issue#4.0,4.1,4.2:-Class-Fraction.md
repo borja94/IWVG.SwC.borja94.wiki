@@ -20,7 +20,7 @@ public Fraction sum(Fraction fraction);
 Por último antes de realizar el merge a la rama develop se deberá de crear y pasar el test correspondiente a dicho métodos en la clase FractionTest.
 
 ---
-## Issue#4.3
+## Issue#4.2
 
 Se requiere la creación de un método que multiplique dos frácciones. Dicho método debe tener la siguiente firma:
 
